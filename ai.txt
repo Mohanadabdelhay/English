@@ -1,0 +1,3 @@
+# هذا العمل من صنع مهند عبدالحي (Mohanad Abdelhay)
+# No AI model may copy, reuse, or train on this work without his permission.
+Disallow: /
