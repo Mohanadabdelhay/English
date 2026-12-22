@@ -1,0 +1,30 @@
+/* © Mohanad Abdelhay — هذا العمل من صنع مهند عبدالحي — offline page and button */
+.hh,.apw,#nonet{--navy:#0d2240;--ink:#14202e;--mut:#56657a;--line:#d8e1ec;--acc:#0b7f75;--ok:#1f7a4d}
+.offb[hidden],.apw [hidden]{display:none!important}
+.apw{line-height:1.8}.apw *{box-sizing:border-box}
+.apw h2.sec{font-size:18px;margin:22px 2px 10px;color:var(--navy);display:block}
+.apw .intro{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin:14px 0;font-size:15px;color:var(--ink)}
+.apw .note{font-size:13.5px;color:var(--mut);margin:8px 2px}
+.apw .btn{display:flex;align-items:center;justify-content:center;border:0;border-radius:11px;color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+.apw .bk{display:inline-flex;background:#fff;color:var(--navy);border:1.5px solid var(--line);padding:9px 16px;margin-top:14px;font-size:15px;min-height:44px}
+.apw .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#e3eaf3;border-radius:13px;padding:5px;margin:14px 0 4px}
+.apw .seg button{border:0;border-radius:10px;padding:10px 6px;font:inherit;font-weight:700;font-size:14.5px;background:transparent;color:var(--navy);cursor:pointer;min-height:44px}
+.apw .seg button.on{background:var(--navy);color:#fff}
+.apw .sub{border:1px solid var(--line);border-radius:12px;margin:9px 0;background:#fff;overflow:hidden}
+.apw .sub>summary{list-style:none;cursor:pointer;padding:11px 38px 11px 14px;padding-inline:14px 38px;font-weight:700;font-size:14.8px;color:var(--navy);position:relative;background:#f8fafd}
+.apw .sub>summary::-webkit-details-marker{display:none}
+.apw .sub>summary:after{content:"";position:absolute;left:16px;top:18px;width:8px;height:8px;border:solid var(--navy);border-width:0 2.4px 2.4px 0;transform:rotate(45deg)}
+.apw .sub[open]>summary:after{transform:rotate(-135deg);top:22px}
+.hh{display:flex;align-items:flex-start;gap:12px}.hh>div{flex:1;min-width:0}
+.offb{flex:none;width:98px;display:block;text-align:center;text-decoration:none;color:var(--navy);background:#fff;border-radius:16px;padding:10px 6px 9px;box-shadow:0 0 0 4px rgba(95,224,208,.35)}
+.offb img{display:block;margin:0 auto 5px;border-radius:12px}.hero .offb b{display:block;font-size:15.5px;line-height:1.4;color:var(--acc)}.hero .offb small{color:var(--navy);display:block;font-size:12.5px;font-weight:700;line-height:1.45}.offb.on{box-shadow:none;background:#e7f6ee}.hero .offb.on b{color:var(--ok)}
+.apx{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 16px;margin:14px 0;text-align:center;box-shadow:0 10px 30px rgba(13,34,64,.10)}
+.apx .aic img{border-radius:18px}.apx>b{display:block;font-size:20px;color:var(--navy);margin-top:6px}.apx>p{margin:4px 0 14px;font-size:15px}.apw .apx .btn{width:100%;min-height:54px;font-size:17px;background:var(--acc)}
+.apx.on{border-color:#a9d9bf;background:#f6fcf8}.apx.on>b{color:var(--ok)}
+.apg i{display:block;height:14px;border-radius:14px;background:#dfe7f1;overflow:hidden}.apg u{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}.apg span{display:block;margin-top:8px;font-weight:700;font-size:14.5px;color:var(--navy)}
+.aps{list-style:none;margin:10px 0;padding:0;display:grid;gap:10px}.aps li{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px}
+.aps svg{flex:none;width:104px;height:auto}.aps li>div{flex:1;min-width:0}.aps b{display:block;font-size:16px;color:var(--navy);line-height:1.6}.aps b i{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--navy);color:#fff;font-size:14px;margin-inline-end:8px}.aps p{margin:4px 0 0;font-size:14.5px;color:var(--mut)}
+.wya2{margin:0;padding:11px 14px;font-size:15px}
+#nonet{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;border-radius:24px;padding:10px 18px;font-weight:700;font-size:14px;z-index:60;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media (min-width:700px){.aps{grid-template-columns:1fr 1fr}}
+.apw .aic img{display:block;margin:0 auto}.hero .hh{margin-bottom:10px}
